@@ -1,0 +1,304 @@
+[INFO] 2025-08-09 00:37:49,673 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 00:37:50,167 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 00:37:50,169 cultural_api.services.ai_processor: Processing cultural item: 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 00:37:50,182 cultural_api.services.ai_processor: Starting analysis for document file: paperpdf-1630413787_bakiga.pdf
+[INFO] 2025-08-09 00:37:50,182 cultural_api.services.ai_processor: Starting document analysis...
+[INFO] 2025-08-09 00:37:50,183 cultural_api.services.ai_processor: Extracting text from pdf file
+[INFO] 2025-08-09 00:37:50,183 cultural_api.services.ai_processor: Reading PDF file...
+[INFO] 2025-08-09 00:37:50,223 cultural_api.services.ai_processor: Processing 8 of 8 pages
+[INFO] 2025-08-09 00:37:50,329 cultural_api.services.ai_processor: Processed page 1/8
+[INFO] 2025-08-09 00:37:50,440 cultural_api.services.ai_processor: Processed page 2/8
+[INFO] 2025-08-09 00:37:50,557 cultural_api.services.ai_processor: Processed page 3/8
+[INFO] 2025-08-09 00:37:50,668 cultural_api.services.ai_processor: Processed page 4/8
+[INFO] 2025-08-09 00:37:50,780 cultural_api.services.ai_processor: Processed page 5/8
+[INFO] 2025-08-09 00:37:50,954 cultural_api.services.ai_processor: Processed page 6/8
+[INFO] 2025-08-09 00:37:51,085 cultural_api.services.ai_processor: Processed page 7/8
+[INFO] 2025-08-09 00:37:51,119 cultural_api.services.ai_processor: Processed page 8/8
+[INFO] 2025-08-09 00:37:51,120 cultural_api.services.ai_processor: PDF extraction complete: 39278 characters
+[INFO] 2025-08-09 00:37:51,120 cultural_api.services.ai_processor: Text extracted successfully. Length: 39278 characters
+[INFO] 2025-08-09 00:37:51,120 cultural_api.services.ai_processor: Making OpenAI API call...
+[INFO] 2025-08-09 00:37:51,121 cultural_api.services.ai_processor: Content truncated from 39278 to 8000 characters
+[ERROR] 2025-08-09 00:37:56,211 cultural_api.services.ai_processor: Error calling OpenAI API: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+[ERROR] 2025-08-09 00:37:56,217 cultural_api.services.ai_processor: Failed to save analysis to database: AIAnalysis() got unexpected keyword arguments: 'themes_and_values', 'traditions_customs', 'social_structure', 'preservation_value', 'modern_relevance', 'summary', 'full_analysis_text', 'extracted_text', 'processing_time', 'character_count'
+[INFO] 2025-08-09 00:37:56,227 cultural_api.services.ai_processor: Processing completed successfully for item 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 00:40:08,190 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 00:40:08,649 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 00:40:08,651 cultural_api.services.ai_processor: Processing cultural item: 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 00:40:08,658 cultural_api.services.ai_processor: Starting analysis for document file: paperpdf-1630413787_bakiga.pdf
+[INFO] 2025-08-09 00:40:08,658 cultural_api.services.ai_processor: Starting document analysis...
+[INFO] 2025-08-09 00:40:08,659 cultural_api.services.ai_processor: Extracting text from pdf file
+[INFO] 2025-08-09 00:40:08,659 cultural_api.services.ai_processor: Reading PDF file...
+[INFO] 2025-08-09 00:40:08,663 cultural_api.services.ai_processor: Processing 8 of 8 pages
+[INFO] 2025-08-09 00:40:08,755 cultural_api.services.ai_processor: Processed page 1/8
+[INFO] 2025-08-09 00:40:08,864 cultural_api.services.ai_processor: Processed page 2/8
+[INFO] 2025-08-09 00:40:08,999 cultural_api.services.ai_processor: Processed page 3/8
+[INFO] 2025-08-09 00:40:09,124 cultural_api.services.ai_processor: Processed page 4/8
+[INFO] 2025-08-09 00:40:09,245 cultural_api.services.ai_processor: Processed page 5/8
+[INFO] 2025-08-09 00:40:09,432 cultural_api.services.ai_processor: Processed page 6/8
+[INFO] 2025-08-09 00:40:09,541 cultural_api.services.ai_processor: Processed page 7/8
+[INFO] 2025-08-09 00:40:09,571 cultural_api.services.ai_processor: Processed page 8/8
+[INFO] 2025-08-09 00:40:09,572 cultural_api.services.ai_processor: PDF extraction complete: 39278 characters
+[INFO] 2025-08-09 00:40:09,573 cultural_api.services.ai_processor: Text extracted successfully. Length: 39278 characters
+[INFO] 2025-08-09 00:40:09,573 cultural_api.services.ai_processor: Making OpenAI API call...
+[INFO] 2025-08-09 00:40:09,573 cultural_api.services.ai_processor: Content truncated from 39278 to 8000 characters
+[ERROR] 2025-08-09 00:40:17,911 cultural_api.services.ai_processor: Error calling OpenAI API: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+[ERROR] 2025-08-09 00:40:17,916 cultural_api.services.ai_processor: Failed to save analysis to database: AIAnalysis() got unexpected keyword arguments: 'themes_and_values', 'traditions_customs', 'social_structure', 'preservation_value', 'modern_relevance', 'summary', 'full_analysis_text', 'extracted_text', 'processing_time', 'character_count'
+[INFO] 2025-08-09 00:40:17,929 cultural_api.services.ai_processor: Processing completed successfully for item 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 12:20:01,877 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 12:28:15,558 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 12:33:53,629 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 12:33:54,132 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 12:33:54,133 cultural_api.services.ai_processor: Processing cultural item: 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 12:33:54,146 cultural_api.services.ai_processor: Starting analysis for document file: paperpdf-1630413787_bakiga.pdf
+[INFO] 2025-08-09 12:33:54,146 cultural_api.services.ai_processor: Starting document analysis...
+[INFO] 2025-08-09 12:33:54,147 cultural_api.services.ai_processor: Extracting text from pdf file
+[INFO] 2025-08-09 12:33:54,147 cultural_api.services.ai_processor: Reading PDF file...
+[INFO] 2025-08-09 12:33:54,178 cultural_api.services.ai_processor: Processing 8 of 8 pages
+[INFO] 2025-08-09 12:33:54,270 cultural_api.services.ai_processor: Processed page 1/8
+[INFO] 2025-08-09 12:33:54,382 cultural_api.services.ai_processor: Processed page 2/8
+[INFO] 2025-08-09 12:33:54,489 cultural_api.services.ai_processor: Processed page 3/8
+[INFO] 2025-08-09 12:33:54,613 cultural_api.services.ai_processor: Processed page 4/8
+[INFO] 2025-08-09 12:33:54,728 cultural_api.services.ai_processor: Processed page 5/8
+[INFO] 2025-08-09 12:33:54,897 cultural_api.services.ai_processor: Processed page 6/8
+[INFO] 2025-08-09 12:33:55,005 cultural_api.services.ai_processor: Processed page 7/8
+[INFO] 2025-08-09 12:33:55,030 cultural_api.services.ai_processor: Processed page 8/8
+[INFO] 2025-08-09 12:33:55,030 cultural_api.services.ai_processor: PDF extraction complete: 39278 characters
+[INFO] 2025-08-09 12:33:55,030 cultural_api.services.ai_processor: Text extracted successfully. Length: 39278 characters
+[INFO] 2025-08-09 12:33:55,031 cultural_api.services.ai_processor: Making OpenAI API call...
+[INFO] 2025-08-09 12:33:55,031 cultural_api.services.ai_processor: Content truncated from 39278 to 8000 characters
+[ERROR] 2025-08-09 12:34:01,272 cultural_api.services.ai_processor: Error calling OpenAI API: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+[ERROR] 2025-08-09 12:34:01,278 cultural_api.services.ai_processor: Failed to save analysis to database: AIAnalysis() got unexpected keyword arguments: 'themes_and_values', 'traditions_customs', 'social_structure', 'preservation_value', 'modern_relevance', 'summary', 'full_analysis_text', 'extracted_text', 'processing_time', 'character_count'
+[INFO] 2025-08-09 12:34:01,284 cultural_api.services.ai_processor: Processing completed successfully for item 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 12:36:35,624 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 12:36:46,309 cultural_api.services.ai_processor: Processing cultural item: 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 12:36:46,318 cultural_api.services.ai_processor: Starting analysis for document file: paperpdf-1630413787_bakiga.pdf
+[INFO] 2025-08-09 12:36:46,319 cultural_api.services.ai_processor: Starting document analysis...
+[INFO] 2025-08-09 12:36:46,320 cultural_api.services.ai_processor: Extracting text from pdf file
+[INFO] 2025-08-09 12:36:46,320 cultural_api.services.ai_processor: Reading PDF file...
+[INFO] 2025-08-09 12:36:46,331 cultural_api.services.ai_processor: Processing 8 of 8 pages
+[INFO] 2025-08-09 12:36:46,388 cultural_api.services.ai_processor: Processed page 1/8
+[INFO] 2025-08-09 12:36:46,446 cultural_api.services.ai_processor: Processed page 2/8
+[INFO] 2025-08-09 12:36:46,513 cultural_api.services.ai_processor: Processed page 3/8
+[INFO] 2025-08-09 12:36:46,583 cultural_api.services.ai_processor: Processed page 4/8
+[INFO] 2025-08-09 12:36:46,646 cultural_api.services.ai_processor: Processed page 5/8
+[INFO] 2025-08-09 12:36:46,704 cultural_api.services.ai_processor: Processed page 6/8
+[INFO] 2025-08-09 12:36:46,758 cultural_api.services.ai_processor: Processed page 7/8
+[INFO] 2025-08-09 12:36:46,785 cultural_api.services.ai_processor: Processed page 8/8
+[INFO] 2025-08-09 12:36:46,785 cultural_api.services.ai_processor: PDF extraction complete: 39278 characters
+[INFO] 2025-08-09 12:36:46,785 cultural_api.services.ai_processor: Text extracted successfully. Length: 39278 characters
+[INFO] 2025-08-09 12:36:46,786 cultural_api.services.ai_processor: Making OpenAI API call...
+[INFO] 2025-08-09 12:36:46,786 cultural_api.services.ai_processor: Content truncated from 39278 to 8000 characters
+[ERROR] 2025-08-09 12:36:51,266 cultural_api.services.ai_processor: Error calling OpenAI API: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+[ERROR] 2025-08-09 12:36:51,267 cultural_api.services.ai_processor: Failed to save analysis to database: AIAnalysis() got unexpected keyword arguments: 'themes_and_values', 'traditions_customs', 'social_structure', 'preservation_value', 'modern_relevance', 'summary', 'full_analysis_text', 'extracted_text', 'processing_time', 'character_count'
+[INFO] 2025-08-09 12:36:51,275 cultural_api.services.ai_processor: Processing completed successfully for item 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 13:37:12,551 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 13:37:49,136 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 13:53:25,134 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 13:53:25,611 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 13:53:25,640 cultural_api.services.ai_processor: Analysis saved to database with ID: 1
+[INFO] 2025-08-09 13:54:20,223 cultural_api.services.ai_processor: Processing cultural item: 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 13:54:20,236 cultural_api.services.ai_processor: Starting analysis for document file: paperpdf-1630413787_bakiga.pdf
+[INFO] 2025-08-09 13:54:20,236 cultural_api.services.ai_processor: Starting document analysis...
+[INFO] 2025-08-09 13:54:20,236 cultural_api.services.ai_processor: Extracting text from pdf file
+[INFO] 2025-08-09 13:54:20,237 cultural_api.services.ai_processor: Reading PDF file...
+[INFO] 2025-08-09 13:54:20,252 cultural_api.services.ai_processor: Processing 8 of 8 pages
+[INFO] 2025-08-09 13:54:20,312 cultural_api.services.ai_processor: Processed page 1/8
+[INFO] 2025-08-09 13:54:20,371 cultural_api.services.ai_processor: Processed page 2/8
+[INFO] 2025-08-09 13:54:20,436 cultural_api.services.ai_processor: Processed page 3/8
+[INFO] 2025-08-09 13:54:20,495 cultural_api.services.ai_processor: Processed page 4/8
+[INFO] 2025-08-09 13:54:20,564 cultural_api.services.ai_processor: Processed page 5/8
+[INFO] 2025-08-09 13:54:20,673 cultural_api.services.ai_processor: Processed page 6/8
+[INFO] 2025-08-09 13:54:20,723 cultural_api.services.ai_processor: Processed page 7/8
+[INFO] 2025-08-09 13:54:20,755 cultural_api.services.ai_processor: Processed page 8/8
+[INFO] 2025-08-09 13:54:20,756 cultural_api.services.ai_processor: PDF extraction complete: 39278 characters
+[INFO] 2025-08-09 13:54:20,756 cultural_api.services.ai_processor: Text extracted successfully. Length: 39278 characters
+[INFO] 2025-08-09 13:54:20,756 cultural_api.services.ai_processor: Making OpenAI API call...
+[INFO] 2025-08-09 13:54:20,757 cultural_api.services.ai_processor: Content truncated from 39278 to 8000 characters
+[ERROR] 2025-08-09 13:54:25,119 cultural_api.services.ai_processor: Error calling OpenAI API: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+[ERROR] 2025-08-09 13:54:25,123 cultural_api.services.ai_processor: Failed to save analysis to database: UNIQUE constraint failed: cultural_api_aianalysis.cultural_item_id
+[INFO] 2025-08-09 13:54:25,146 cultural_api.services.ai_processor: Processing completed successfully for item 2ca963be-78ad-4076-bf61-eab3545f5f3e
+[INFO] 2025-08-09 14:19:17,921 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 14:19:18,355 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 14:19:18,358 cultural_api.services.ai_processor: Extracting text from pdf file
+[INFO] 2025-08-09 14:19:18,358 cultural_api.services.ai_processor: Reading PDF file...
+[INFO] 2025-08-09 14:19:18,366 cultural_api.services.ai_processor: Processing 8 of 8 pages
+[INFO] 2025-08-09 14:19:18,455 cultural_api.services.ai_processor: Processed page 1/8
+[INFO] 2025-08-09 14:19:18,559 cultural_api.services.ai_processor: Processed page 2/8
+[INFO] 2025-08-09 14:19:18,683 cultural_api.services.ai_processor: Processed page 3/8
+[INFO] 2025-08-09 14:19:18,799 cultural_api.services.ai_processor: Processed page 4/8
+[INFO] 2025-08-09 14:19:18,910 cultural_api.services.ai_processor: Processed page 5/8
+[INFO] 2025-08-09 14:19:19,045 cultural_api.services.ai_processor: Processed page 6/8
+[INFO] 2025-08-09 14:19:19,152 cultural_api.services.ai_processor: Processed page 7/8
+[INFO] 2025-08-09 14:19:19,177 cultural_api.services.ai_processor: Processed page 8/8
+[INFO] 2025-08-09 14:19:19,178 cultural_api.services.ai_processor: PDF extraction complete: 39278 characters
+[ERROR] 2025-08-09 14:21:13,659 cultural_api.services.ai_processor: Failed to save analysis to database: UNIQUE constraint failed: cultural_api_aianalysis.cultural_item_id
+[INFO] 2025-08-09 20:51:05,636 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 20:53:28,116 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 21:15:07,668 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 21:27:33,188 cultural_api.services.ai_processor: AIProcessor initialized with OpenAI client
+[INFO] 2025-08-09 21:27:54,373 cultural_api.services.ai_processor: Starting analysis for document file: test-lango-artifact_Na3FOvN.txt
+[INFO] 2025-08-09 21:27:54,374 cultural_api.services.ai_processor: Starting document analysis...
+[INFO] 2025-08-09 21:27:54,374 cultural_api.services.ai_processor: Extracting text from txt file
+[INFO] 2025-08-09 21:27:54,375 cultural_api.services.ai_processor: Reading TXT file...
+[INFO] 2025-08-09 21:27:54,394 cultural_api.services.ai_processor: TXT file read successfully with utf-8 encoding
+[INFO] 2025-08-09 21:27:54,394 cultural_api.services.ai_processor: Text extracted successfully. Length: 40 characters
+[INFO] 2025-08-09 21:27:54,394 cultural_api.services.ai_processor: Making OpenAI API call...
+[ERROR] 2025-08-09 21:28:04,064 cultural_api.services.ai_processor: Error calling OpenAI API: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+[WARNING] 2025-08-09 22:19:42,810 cultural_api.services.ai_processor: OpenAI API key not found. AI processing will be disabled.
+[INFO] 2025-08-09 22:30:18,701 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-09 22:41:33,413 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-09 22:45:34,470 cultural_api.services.ai_processor: Starting Gemini analysis for document file: test-lango-artifact_3chZ3fi.txt
+[INFO] 2025-08-09 22:45:34,471 cultural_api.services.ai_processor: Starting document analysis with Gemini...
+[INFO] 2025-08-09 22:45:34,471 cultural_api.services.ai_processor: Extracting text from txt file
+[INFO] 2025-08-09 22:45:34,471 cultural_api.services.ai_processor: Reading TXT file...
+[INFO] 2025-08-09 22:45:34,476 cultural_api.services.ai_processor: TXT file read successfully with utf-8 encoding
+[INFO] 2025-08-09 22:45:34,476 cultural_api.services.ai_processor: Text extracted successfully. Length: 40 characters
+[INFO] 2025-08-09 22:45:34,477 cultural_api.services.ai_processor: Making Gemini API call...
+[INFO] 2025-08-09 22:45:39,576 cultural_api.services.ai_processor: Parsing Gemini response...
+[INFO] 2025-08-09 22:45:39,579 cultural_api.services.ai_processor: Gemini response parsing completed successfully
+[INFO] 2025-08-09 22:45:39,580 cultural_api.services.ai_processor: Gemini analysis completed successfully
+[INFO] 2025-08-09 22:49:51,176 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-09 22:51:05,123 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-09 22:51:05,132 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-09 22:51:54,715 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-09 23:22:55,847 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-09 23:23:09,040 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-09 23:23:28,152 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 09:01:28,937 cultural_api.services.ai_processor: Processing cultural item: 0eb047fb-1f13-4db2-9696-0e0ad6cbfb9c
+[INFO] 2025-08-10 09:01:28,959 cultural_api.services.ai_processor: Starting Gemini analysis for document file: test-lango-artifact.txt
+[INFO] 2025-08-10 09:01:28,961 cultural_api.services.ai_processor: Starting document analysis with Gemini...
+[INFO] 2025-08-10 09:01:28,962 cultural_api.services.ai_processor: Extracting text from txt file
+[INFO] 2025-08-10 09:01:28,963 cultural_api.services.ai_processor: Reading TXT file...
+[INFO] 2025-08-10 09:01:28,971 cultural_api.services.ai_processor: TXT file read successfully with utf-8 encoding
+[INFO] 2025-08-10 09:01:28,972 cultural_api.services.ai_processor: Text extracted successfully. Length: 40 characters
+[INFO] 2025-08-10 09:01:28,975 cultural_api.services.ai_processor: Making Gemini API call...
+[INFO] 2025-08-10 09:01:44,235 cultural_api.services.ai_processor: Parsing Gemini response...
+[INFO] 2025-08-10 09:01:44,243 cultural_api.services.ai_processor: Gemini response parsing completed successfully
+[INFO] 2025-08-10 09:01:44,245 cultural_api.services.ai_processor: Gemini analysis completed successfully
+[INFO] 2025-08-10 09:01:44,270 cultural_api.services.ai_processor: Gemini analysis saved to database with ID: 4
+[INFO] 2025-08-10 09:01:44,279 cultural_api.services.ai_processor: Gemini processing completed successfully for item 0eb047fb-1f13-4db2-9696-0e0ad6cbfb9c
+[INFO] 2025-08-10 09:01:44,280 cultural_api.views: Auto-processing completed for item 0eb047fb-1f13-4db2-9696-0e0ad6cbfb9c
+[INFO] 2025-08-10 09:03:15,674 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 09:04:17,603 cultural_api.services.ai_processor: Processing cultural item: 86204c0b-8b62-41e8-8957-e9a6d6e7472c
+[INFO] 2025-08-10 09:04:17,614 cultural_api.services.ai_processor: Starting Gemini analysis for document file: test-lango-artifact_WZdWrlQ.txt
+[INFO] 2025-08-10 09:04:17,615 cultural_api.services.ai_processor: Starting document analysis with Gemini...
+[INFO] 2025-08-10 09:04:17,616 cultural_api.services.ai_processor: Extracting text from txt file
+[INFO] 2025-08-10 09:04:17,617 cultural_api.services.ai_processor: Reading TXT file...
+[INFO] 2025-08-10 09:04:17,620 cultural_api.services.ai_processor: TXT file read successfully with utf-8 encoding
+[INFO] 2025-08-10 09:04:17,621 cultural_api.services.ai_processor: Text extracted successfully. Length: 40 characters
+[INFO] 2025-08-10 09:04:17,622 cultural_api.services.ai_processor: Making Gemini API call...
+[INFO] 2025-08-10 09:04:34,846 cultural_api.services.ai_processor: Parsing Gemini response...
+[INFO] 2025-08-10 09:04:34,849 cultural_api.services.ai_processor: Gemini response parsing completed successfully
+[INFO] 2025-08-10 09:04:34,850 cultural_api.services.ai_processor: Gemini analysis completed successfully
+[INFO] 2025-08-10 09:04:34,867 cultural_api.services.ai_processor: Gemini analysis saved to database with ID: 5
+[INFO] 2025-08-10 09:04:34,880 cultural_api.services.ai_processor: Gemini processing completed successfully for item 86204c0b-8b62-41e8-8957-e9a6d6e7472c
+[INFO] 2025-08-10 09:04:34,881 cultural_api.views: Auto-processing completed for item 86204c0b-8b62-41e8-8957-e9a6d6e7472c
+[INFO] 2025-08-10 09:13:21,911 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 09:15:17,718 cultural_api.services.ai_processor: Processing cultural item: dacf30fa-ad64-499a-937f-e747a2a5051e
+[INFO] 2025-08-10 09:15:17,733 cultural_api.services.ai_processor: Starting Gemini analysis for document file: Lango.pdf
+[INFO] 2025-08-10 09:15:17,735 cultural_api.services.ai_processor: Starting document analysis with Gemini...
+[INFO] 2025-08-10 09:15:17,736 cultural_api.services.ai_processor: Extracting text from pdf file
+[INFO] 2025-08-10 09:15:17,737 cultural_api.services.ai_processor: Reading PDF file...
+[INFO] 2025-08-10 09:15:17,848 cultural_api.services.ai_processor: Processing 7 of 7 pages
+[INFO] 2025-08-10 09:15:17,935 cultural_api.services.ai_processor: Processed page 1/7
+[INFO] 2025-08-10 09:15:18,076 cultural_api.services.ai_processor: Processed page 2/7
+[INFO] 2025-08-10 09:15:18,174 cultural_api.services.ai_processor: Processed page 3/7
+[INFO] 2025-08-10 09:15:18,237 cultural_api.services.ai_processor: Processed page 4/7
+[INFO] 2025-08-10 09:15:18,330 cultural_api.services.ai_processor: Processed page 5/7
+[INFO] 2025-08-10 09:15:18,411 cultural_api.services.ai_processor: Processed page 6/7
+[INFO] 2025-08-10 09:15:18,470 cultural_api.services.ai_processor: Processed page 7/7
+[INFO] 2025-08-10 09:15:18,471 cultural_api.services.ai_processor: PDF extraction complete: 20920 characters
+[INFO] 2025-08-10 09:15:18,472 cultural_api.services.ai_processor: Text extracted successfully. Length: 20920 characters
+[INFO] 2025-08-10 09:15:18,472 cultural_api.services.ai_processor: Making Gemini API call...
+[INFO] 2025-08-10 09:15:18,473 cultural_api.services.ai_processor: Content truncated from 20920 to 12000 characters
+[INFO] 2025-08-10 09:15:27,642 cultural_api.services.ai_processor: Parsing Gemini response...
+[INFO] 2025-08-10 09:15:27,648 cultural_api.services.ai_processor: Gemini response parsing completed successfully
+[INFO] 2025-08-10 09:15:27,649 cultural_api.services.ai_processor: Gemini analysis completed successfully
+[INFO] 2025-08-10 09:15:27,676 cultural_api.services.ai_processor: Gemini analysis saved to database with ID: 6
+[INFO] 2025-08-10 09:15:27,695 cultural_api.services.ai_processor: Gemini processing completed successfully for item dacf30fa-ad64-499a-937f-e747a2a5051e
+[INFO] 2025-08-10 09:15:27,698 cultural_api.views: Auto-processing completed for item dacf30fa-ad64-499a-937f-e747a2a5051e
+[INFO] 2025-08-10 09:39:27,769 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 09:39:35,712 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 09:39:52,302 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 09:41:06,496 cultural_api.services.ai_processor: Processing cultural item: 3e838c9c-5aa4-4b18-a0cc-f69c1484d538
+[INFO] 2025-08-10 09:41:06,514 cultural_api.services.ai_processor: Starting Gemini analysis for document file: Ugandas-Culture-and-Customs_baganda.pdf
+[INFO] 2025-08-10 09:41:06,516 cultural_api.services.ai_processor: Starting document analysis with Gemini...
+[INFO] 2025-08-10 09:41:06,517 cultural_api.services.ai_processor: Extracting text from pdf file
+[INFO] 2025-08-10 09:41:06,518 cultural_api.services.ai_processor: Reading PDF file...
+[INFO] 2025-08-10 09:41:06,601 cultural_api.services.ai_processor: Processing 16 of 16 pages
+[INFO] 2025-08-10 09:41:06,789 cultural_api.services.ai_processor: Processed page 1/16
+[INFO] 2025-08-10 09:41:06,844 cultural_api.services.ai_processor: Processed page 2/16
+[INFO] 2025-08-10 09:41:07,031 cultural_api.services.ai_processor: Processed page 3/16
+[INFO] 2025-08-10 09:41:07,125 cultural_api.services.ai_processor: Processed page 4/16
+[INFO] 2025-08-10 09:41:07,595 cultural_api.services.ai_processor: Processed page 5/16
+[INFO] 2025-08-10 09:41:07,755 cultural_api.services.ai_processor: Processed page 6/16
+[INFO] 2025-08-10 09:41:07,915 cultural_api.services.ai_processor: Processed page 7/16
+[INFO] 2025-08-10 09:41:08,016 cultural_api.services.ai_processor: Processed page 8/16
+[INFO] 2025-08-10 09:41:08,088 cultural_api.services.ai_processor: Processed page 9/16
+[INFO] 2025-08-10 09:41:08,186 cultural_api.services.ai_processor: Processed page 10/16
+[INFO] 2025-08-10 09:41:08,320 cultural_api.services.ai_processor: Processed page 11/16
+[INFO] 2025-08-10 09:41:08,455 cultural_api.services.ai_processor: Processed page 12/16
+[INFO] 2025-08-10 09:41:08,530 cultural_api.services.ai_processor: Processed page 13/16
+[INFO] 2025-08-10 09:41:08,632 cultural_api.services.ai_processor: Processed page 14/16
+[INFO] 2025-08-10 09:41:08,763 cultural_api.services.ai_processor: Processed page 15/16
+[INFO] 2025-08-10 09:41:08,787 cultural_api.services.ai_processor: Processed page 16/16
+[INFO] 2025-08-10 09:41:08,788 cultural_api.services.ai_processor: PDF extraction complete: 33011 characters
+[INFO] 2025-08-10 09:41:08,788 cultural_api.services.ai_processor: Text extracted successfully. Length: 33011 characters
+[INFO] 2025-08-10 09:41:08,789 cultural_api.services.ai_processor: Making Gemini API call...
+[INFO] 2025-08-10 09:41:08,790 cultural_api.services.ai_processor: Content truncated from 33011 to 12000 characters
+[INFO] 2025-08-10 09:41:16,356 cultural_api.services.ai_processor: Parsing Gemini response...
+[INFO] 2025-08-10 09:41:16,357 cultural_api.services.ai_processor: Raw response length: 5204 characters
+[INFO] 2025-08-10 09:41:16,358 cultural_api.services.ai_processor: Response preview: **CULTURAL SIGNIFICANCE:**
+
+This document, while not explicitly focused on Baganda culture alone, provides valuable insights into its position within the broader Ugandan context.  The emphasis on the Baganda as the largest ethnic group (17% of the population in mid-1999) highlights their historical ...
+[INFO] 2025-08-10 09:41:16,947 cultural_api.services.ai_processor: Extracted 5 cultural tags: ['traditional', 'Colonialism', 'Uganda', 'heritage', 'CULTURAL']
+[INFO] 2025-08-10 09:41:16,950 cultural_api.services.ai_processor: Extracted confidence score: 0.8
+[INFO] 2025-08-10 09:41:16,951 cultural_api.services.ai_processor: === PARSING RESULTS ===
+[INFO] 2025-08-10 09:41:16,951 cultural_api.services.ai_processor:   cultural_significance: 806 characters
+[INFO] 2025-08-10 09:41:16,952 cultural_api.services.ai_processor:   historical_context: 767 characters
+[INFO] 2025-08-10 09:41:16,952 cultural_api.services.ai_processor:   themes_and_values: 645 characters
+[INFO] 2025-08-10 09:41:16,952 cultural_api.services.ai_processor:   tags: 5 items
+[INFO] 2025-08-10 09:41:16,953 cultural_api.services.ai_processor:   confidence: 0.8
+[INFO] 2025-08-10 09:41:16,953 cultural_api.services.ai_processor: Gemini analysis completed successfully
+[INFO] 2025-08-10 09:41:16,976 cultural_api.services.ai_processor: Gemini analysis saved to database with ID: 7
+[INFO] 2025-08-10 09:41:16,985 cultural_api.services.ai_processor: Gemini processing completed successfully for item 3e838c9c-5aa4-4b18-a0cc-f69c1484d538
+[INFO] 2025-08-10 09:41:16,985 cultural_api.views: Auto-processing completed for item 3e838c9c-5aa4-4b18-a0cc-f69c1484d538
+[INFO] 2025-08-10 10:49:29,116 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 10:50:04,912 cultural_api.services.ai_processor: Processing cultural item: b23edef5-4ad9-4df2-8884-0b27221e2c33
+[INFO] 2025-08-10 10:50:04,922 cultural_api.services.ai_processor: Starting Gemini analysis for document file: test-lango-artifact_o3Wkv7k.txt
+[INFO] 2025-08-10 10:50:04,922 cultural_api.services.ai_processor: Starting document analysis with Gemini...
+[INFO] 2025-08-10 10:50:04,923 cultural_api.services.ai_processor: Extracting text from txt file
+[INFO] 2025-08-10 10:50:04,925 cultural_api.services.ai_processor: Reading TXT file...
+[INFO] 2025-08-10 10:50:04,953 cultural_api.services.ai_processor: TXT file read successfully with utf-8 encoding
+[INFO] 2025-08-10 10:50:04,954 cultural_api.services.ai_processor: Text extracted successfully. Length: 40 characters
+[INFO] 2025-08-10 10:50:04,955 cultural_api.services.ai_processor: Making Gemini API call...
+[INFO] 2025-08-10 10:50:09,335 cultural_api.services.ai_processor: Parsing Gemini response...
+[INFO] 2025-08-10 10:50:09,336 cultural_api.services.ai_processor: Raw response length: 2520 characters
+[INFO] 2025-08-10 10:50:09,337 cultural_api.services.ai_processor: Response preview: **CULTURAL SIGNIFICANCE:**
+
+The provided text "Test cultural content from Lango culture" is extremely limited.  It offers no specific details about Lango culture, making a detailed cultural significance analysis impossible.  The phrase itself only indicates the *intended* subject matter, not actual ...
+[INFO] 2025-08-10 10:50:09,556 cultural_api.services.ai_processor: Extracted 4 cultural tags: ['heritage', 'community', 'CULTURAL', 'Lango']
+[INFO] 2025-08-10 10:50:09,558 cultural_api.services.ai_processor: Extracted confidence score: 0.0
+[INFO] 2025-08-10 10:50:09,558 cultural_api.services.ai_processor: === PARSING RESULTS ===
+[INFO] 2025-08-10 10:50:09,559 cultural_api.services.ai_processor:   cultural_significance: 609 characters
+[INFO] 2025-08-10 10:50:09,560 cultural_api.services.ai_processor:   historical_context: 308 characters
+[INFO] 2025-08-10 10:50:09,560 cultural_api.services.ai_processor:   themes_and_values: 208 characters
+[INFO] 2025-08-10 10:50:09,561 cultural_api.services.ai_processor:   tags: 4 items
+[INFO] 2025-08-10 10:50:09,562 cultural_api.services.ai_processor:   confidence: 0.0
+[INFO] 2025-08-10 10:50:09,562 cultural_api.services.ai_processor: Gemini analysis completed successfully
+[INFO] 2025-08-10 10:50:09,574 cultural_api.services.ai_processor: Gemini analysis saved to database with ID: 8
+[INFO] 2025-08-10 10:50:09,584 cultural_api.services.ai_processor: Gemini processing completed successfully for item b23edef5-4ad9-4df2-8884-0b27221e2c33
+[INFO] 2025-08-10 10:50:09,585 cultural_api.views: Auto-processing completed for item b23edef5-4ad9-4df2-8884-0b27221e2c33
+[INFO] 2025-08-10 13:50:57,723 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 14:45:57,100 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 14:47:10,877 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 14:53:44,342 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 14:59:40,800 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 15:00:03,840 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 15:09:56,220 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 15:37:12,610 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 15:37:23,588 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[ERROR] 2025-08-10 15:37:32,660 cultural_api.views: Error getting regional data: name 'all_cultures' is not defined
+[ERROR] 2025-08-10 15:37:32,664 cultural_api.views: Error getting regional data: name 'all_cultures' is not defined
+[INFO] 2025-08-10 15:39:41,447 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
+[INFO] 2025-08-10 15:39:50,404 cultural_api.services.ai_processor: AIProcessor initialized with Gemini model: gemini-1.5-flash
